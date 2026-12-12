@@ -151,7 +151,7 @@ for this scenario worked out as concrete order instances.
 
 1. **Structure vs. runtime state**: These YAML files describe only the
    allowed shape and rules. Actual live orders, their current status,
-   and real quantities/dates live in the OMS/WMS runtime database (KCC),
+   and real quantities/dates live in the OMS/WMS runtime database,
    not here - analogous to `Topology-as-Code`'s own structure-vs-runtime
    principle.
 

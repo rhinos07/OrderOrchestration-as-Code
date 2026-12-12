@@ -50,8 +50,8 @@ identity layer, then a `structure/` vs. `strategies/` split by change
 frequency and reviewer.
 
 **What this repo is not**: it does not track live orders, their current
-status, or actual quantities/dates (that's runtime state in the OMS/WMS
-- here, KCC). It does not define item/article master data (that's
+status, or actual quantities/dates (that's runtime state in the
+OMS/WMS). It does not define item/article master data (that's
 `MasterData-as-Code`). And it does not define *how* a triggered workflow
 is executed inside the warehouse (that's `Topology-as-Code`'s
 `movement_rules.yaml`/`replenishment.yaml`). This repo only defines: for
@@ -483,7 +483,7 @@ sub-order. `examples/order_walkthrough/` is hand-verified against
 
 - **Runtime state**: actual live orders, their current status, real
   quantities/dates, waves, warehouse tasks - these live in the OMS/WMS
-  runtime database (KCC), not here.
+  runtime database, not here.
 - **Item/article master data**: SKUs, batches, UOM conversions - that's
   `MasterData-as-Code`.
 - **Warehouse structure and movement rules**: physical layout,
